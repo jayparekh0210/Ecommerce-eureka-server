@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: Ecom-Eureka-Server
+Eureka:
+  client:
+    registerWithEureka: false
+    fetchRegistry: false
+server:
+  port: 8761
